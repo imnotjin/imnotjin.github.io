@@ -1,7 +1,6 @@
 ---
 title: Multi-table INSERT and MERGE
 tags:
-  - school
   - sql
   - oracle
   - data-warehousing

@@ -1,7 +1,6 @@
 ---
 title: Linux OS Architecture
 tags:
-  - school
   - linux
 date: 2026-12-18
 ---

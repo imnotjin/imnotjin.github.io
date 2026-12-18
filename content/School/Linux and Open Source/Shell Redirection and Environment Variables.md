@@ -1,7 +1,6 @@
 ---
 title: Shell, Redirection, and Environment Variables
 tags:
-  - school
   - linux
   - shell
 date: 2026-12-18

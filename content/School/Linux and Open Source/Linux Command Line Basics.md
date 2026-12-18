@@ -1,7 +1,6 @@
 ---
 title: Linux Command Line Basics
 tags:
-  - school
   - linux
   - shell
 date: 2026-12-18

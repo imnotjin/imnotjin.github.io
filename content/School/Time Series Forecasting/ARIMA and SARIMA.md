@@ -1,7 +1,6 @@
 ---
 title: ARIMA and SARIMA
 tags:
-  - school
   - time-series
   - statistics
 date: 2026-12-18

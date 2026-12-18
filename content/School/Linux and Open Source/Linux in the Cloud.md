@@ -1,7 +1,6 @@
 ---
 title: Linux in the Cloud
 tags:
-  - school
   - linux
   - infrastructure
 date: 2026-12-18

@@ -1,7 +1,6 @@
 ---
 title: Linux Package Management
 tags:
-  - school
   - linux
 date: 2026-12-18
 ---

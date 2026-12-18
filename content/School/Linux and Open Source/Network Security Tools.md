@@ -1,7 +1,6 @@
 ---
 title: Network Security Tools
 tags:
-  - school
   - security
 date: 2026-12-18
 ---

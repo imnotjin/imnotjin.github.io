@@ -1,7 +1,6 @@
 ---
 title: SQL Set Operations
 tags:
-  - school
   - sql
 date: 2026-12-18
 ---

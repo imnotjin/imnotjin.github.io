@@ -1,7 +1,6 @@
 ---
 title: Free Software vs Open Source
 tags:
-  - school
   - open-source
 date: 2026-12-18
 ---

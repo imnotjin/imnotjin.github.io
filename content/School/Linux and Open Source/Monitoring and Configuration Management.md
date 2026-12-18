@@ -1,7 +1,6 @@
 ---
 title: Monitoring and Configuration Management
 tags:
-  - school
   - devops
   - infrastructure
 date: 2026-12-18

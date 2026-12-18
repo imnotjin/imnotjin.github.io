@@ -1,7 +1,6 @@
 ---
 title: Virtual Machines and VirtualBox
 tags:
-  - school
   - infrastructure
 date: 2026-12-18
 ---

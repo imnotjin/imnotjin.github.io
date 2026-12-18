@@ -1,7 +1,6 @@
 ---
 title: Data Integration and ETL
 tags:
-  - school
   - databases
   - oracle
   - data-warehousing

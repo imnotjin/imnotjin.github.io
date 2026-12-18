@@ -1,7 +1,6 @@
 ---
 title: Multi-Output ML Forecasting
 tags:
-  - school
   - time-series
   - machine-learning
 date: 2026-12-18

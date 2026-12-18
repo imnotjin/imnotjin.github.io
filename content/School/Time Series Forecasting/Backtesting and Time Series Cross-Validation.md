@@ -1,7 +1,6 @@
 ---
 title: Backtesting and Time Series Cross-Validation
 tags:
-  - school
   - time-series
   - machine-learning
 date: 2026-12-18

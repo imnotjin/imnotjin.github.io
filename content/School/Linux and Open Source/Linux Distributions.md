@@ -1,7 +1,6 @@
 ---
 title: Linux Distributions
 tags:
-  - school
   - linux
 date: 2026-12-18
 ---

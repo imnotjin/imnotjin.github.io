@@ -1,7 +1,6 @@
 ---
 title: SQL DDL - Creating and Altering Tables
 tags:
-  - school
   - sql
   - oracle
 date: 2026-12-18

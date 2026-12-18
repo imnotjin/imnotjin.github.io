@@ -1,7 +1,6 @@
 ---
 title: Relational Model
 tags:
-  - school
   - databases
 date: 2026-12-18
 ---

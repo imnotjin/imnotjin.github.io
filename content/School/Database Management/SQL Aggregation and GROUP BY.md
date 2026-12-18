@@ -1,7 +1,6 @@
 ---
 title: SQL Aggregation and GROUP BY
 tags:
-  - school
   - sql
 date: 2026-12-18
 ---

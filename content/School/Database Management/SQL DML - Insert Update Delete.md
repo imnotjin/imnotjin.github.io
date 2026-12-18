@@ -1,7 +1,6 @@
 ---
 title: SQL DML - Insert Update Delete
 tags:
-  - school
   - sql
   - oracle
 date: 2026-12-18

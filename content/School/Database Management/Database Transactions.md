@@ -1,7 +1,6 @@
 ---
 title: Database Transactions
 tags:
-  - school
   - databases
   - sql
 date: 2026-12-18

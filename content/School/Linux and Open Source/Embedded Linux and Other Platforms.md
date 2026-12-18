@@ -1,7 +1,6 @@
 ---
 title: Embedded Linux and Other Platforms
 tags:
-  - school
   - linux
 date: 2026-12-18
 ---

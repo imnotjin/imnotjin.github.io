@@ -1,7 +1,6 @@
 ---
 title: Linux Security Hardening
 tags:
-  - school
   - linux
   - security
 date: 2026-12-18

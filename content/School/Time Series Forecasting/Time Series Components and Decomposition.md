@@ -1,7 +1,6 @@
 ---
 title: Time Series Components and Decomposition
 tags:
-  - school
   - time-series
 date: 2026-12-18
 ---

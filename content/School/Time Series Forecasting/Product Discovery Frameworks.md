@@ -1,7 +1,6 @@
 ---
 title: Product Discovery Frameworks
 tags:
-  - school
   - business
 date: 2026-12-18
 ---

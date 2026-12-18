@@ -1,7 +1,6 @@
 ---
 title: Forecast Accuracy Metrics
 tags:
-  - school
   - time-series
   - machine-learning
 date: 2026-12-18

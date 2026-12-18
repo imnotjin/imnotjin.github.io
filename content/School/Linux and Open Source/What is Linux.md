@@ -1,7 +1,6 @@
 ---
 title: What is Linux
 tags:
-  - school
   - linux
   - open-source
 date: 2026-12-18

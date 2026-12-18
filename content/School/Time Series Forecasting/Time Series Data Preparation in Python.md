@@ -1,7 +1,6 @@
 ---
 title: Time Series Data Preparation in Python
 tags:
-  - school
   - time-series
   - python
 date: 2026-12-18

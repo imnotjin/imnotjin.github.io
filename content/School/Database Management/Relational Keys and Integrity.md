@@ -1,7 +1,6 @@
 ---
 title: Relational Keys and Integrity
 tags:
-  - school
   - databases
 date: 2026-12-18
 ---

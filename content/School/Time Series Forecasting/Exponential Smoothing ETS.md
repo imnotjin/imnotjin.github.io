@@ -1,7 +1,6 @@
 ---
 title: Exponential Smoothing (ETS)
 tags:
-  - school
   - time-series
 date: 2026-12-18
 ---

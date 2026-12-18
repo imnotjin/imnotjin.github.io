@@ -1,7 +1,6 @@
 ---
 title: Linux Kernel Compilation
 tags:
-  - school
   - linux
 date: 2026-12-18
 ---

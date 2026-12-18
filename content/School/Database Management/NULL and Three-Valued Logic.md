@@ -1,7 +1,6 @@
 ---
 title: NULL and Three-Valued Logic
 tags:
-  - school
   - databases
   - sql
 date: 2026-12-18

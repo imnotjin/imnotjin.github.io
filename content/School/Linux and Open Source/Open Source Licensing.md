@@ -1,7 +1,6 @@
 ---
 title: Open Source Licensing
 tags:
-  - school
   - open-source
 date: 2026-12-18
 ---

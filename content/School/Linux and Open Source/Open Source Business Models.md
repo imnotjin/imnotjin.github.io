@@ -1,7 +1,6 @@
 ---
 title: Open Source Business Models
 tags:
-  - school
   - open-source
   - business
 date: 2026-12-18

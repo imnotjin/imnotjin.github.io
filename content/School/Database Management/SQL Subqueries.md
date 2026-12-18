@@ -1,7 +1,6 @@
 ---
 title: SQL Subqueries
 tags:
-  - school
   - sql
 date: 2026-12-18
 ---

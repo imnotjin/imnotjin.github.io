@@ -1,7 +1,6 @@
 ---
 title: Multicollinearity and VIF
 tags:
-  - school
   - statistics
   - machine-learning
 date: 2026-12-18

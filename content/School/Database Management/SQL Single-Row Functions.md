@@ -1,7 +1,6 @@
 ---
 title: SQL Single-Row Functions
 tags:
-  - school
   - sql
   - oracle
 date: 2026-12-18

@@ -1,7 +1,6 @@
 ---
 title: BCNF and Fourth Normal Form
 tags:
-  - school
   - databases
   - data-modeling
 date: 2026-12-18

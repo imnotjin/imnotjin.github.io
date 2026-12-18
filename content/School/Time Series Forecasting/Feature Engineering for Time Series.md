@@ -1,7 +1,6 @@
 ---
 title: Feature Engineering for Time Series
 tags:
-  - school
   - time-series
   - machine-learning
 date: 2026-12-18

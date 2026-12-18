@@ -1,7 +1,6 @@
 ---
 title: Cron Scheduling
 tags:
-  - school
   - linux
   - devops
 date: 2026-12-18

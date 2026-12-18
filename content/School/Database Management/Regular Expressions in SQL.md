@@ -1,7 +1,6 @@
 ---
 title: Regular Expressions in SQL
 tags:
-  - school
   - sql
   - regex
 date: 2026-12-18

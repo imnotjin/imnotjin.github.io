@@ -1,7 +1,6 @@
 ---
 title: Regular Expressions in the Shell
 tags:
-  - school
   - shell
   - regex
 date: 2026-12-18

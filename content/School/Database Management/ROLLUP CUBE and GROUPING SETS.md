@@ -1,7 +1,6 @@
 ---
 title: ROLLUP CUBE and GROUPING SETS
 tags:
-  - school
   - sql
   - data-warehousing
 date: 2026-12-18

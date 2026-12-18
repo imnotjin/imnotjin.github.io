@@ -1,7 +1,6 @@
 ---
 title: SQL SELECT and Filtering
 tags:
-  - school
   - sql
   - oracle
 date: 2026-12-18

@@ -1,7 +1,6 @@
 ---
 title: System Catalog
 tags:
-  - school
   - databases
   - oracle
 date: 2026-12-18

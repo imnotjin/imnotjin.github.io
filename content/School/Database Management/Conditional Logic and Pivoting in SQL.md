@@ -1,7 +1,6 @@
 ---
 title: Conditional Logic and Pivoting in SQL
 tags:
-  - school
   - sql
   - data-warehousing
 date: 2026-12-18

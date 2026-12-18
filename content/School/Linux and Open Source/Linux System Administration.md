@@ -1,7 +1,6 @@
 ---
 title: Linux System Administration
 tags:
-  - school
   - linux
   - devops
 date: 2026-12-18
