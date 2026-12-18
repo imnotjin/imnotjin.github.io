@@ -1,10 +1,5 @@
 ---
-title: Linux and Open Source MOC
-tags:
-  - school
-  - moc
-  - linux
-  - open-source
+title: Linux and Open Source
 date: 2026-12-18
 ---
 

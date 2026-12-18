@@ -1,9 +1,5 @@
 ---
-title: Time Series Forecasting MOC
-tags:
-  - school
-  - moc
-  - time-series
+title: Time Series Forecasting
 date: 2026-12-18
 ---
 

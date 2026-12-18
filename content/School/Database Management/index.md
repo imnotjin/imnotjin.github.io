@@ -1,10 +1,5 @@
 ---
-title: Databases MOC
-tags:
-  - school
-  - moc
-  - databases
-  - sql
+title: Database Management
 date: 2026-12-18
 ---
 
